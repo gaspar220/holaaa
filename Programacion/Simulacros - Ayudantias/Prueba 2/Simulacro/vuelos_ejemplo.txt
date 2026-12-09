@@ -1,0 +1,46 @@
+enero|101|SCL|Santiago, Chile|RM|202|PMC|Puerto Montt, Chile|LL|800|15|945|10
+enero|101|SCL|Santiago, Chile|RM|202|PMC|Puerto Montt, Chile|LL|930|25|1110|20
+enero|303|CCP|Concepcion, Chile|BI|101|SCL|Santiago, Chile|RM|700|-5|810|-12
+enero|404|IQQ|Iquique, Chile|TA|101|SCL|Santiago, Chile|RM|1200|0|1420|-8
+febrero|101|SCL|Santiago, Chile|RM|505|ANF|Antofagasta, Chile|AN|900|30|1100|25
+febrero|101|SCL|Santiago, Chile|RM|505|ANF|Antofagasta, Chile|AN|1400|20|1600|15
+febrero|505|ANF|Antofagasta, Chile|AN|202|PMC|Puerto Montt, Chile|LL|1000|-10|1230|-20
+febrero|606|CJC|Calama, Chile|AN|101|SCL|Santiago, Chile|RM|1600|5|1800|-3
+marzo|202|PMC|Puerto Montt, Chile|LL|101|SCL|Santiago, Chile|RM|700|12|815|8
+marzo|202|PMC|Puerto Montt, Chile|LL|101|SCL|Santiago, Chile|RM|1100|18|1215|14
+marzo|303|CCP|Concepcion, Chile|BI|505|ANF|Antofagasta, Chile|AN|1300|-8|1510|-15
+marzo|707|ZAL|Valdivia, Chile|LR|101|SCL|Santiago, Chile|RM|1700|40|1820|35
+abril|101|SCL|Santiago, Chile|RM|303|CCP|Concepcion, Chile|BI|800|0|910|-10
+abril|101|SCL|Santiago, Chile|RM|303|CCP|Concepcion, Chile|BI|1000|35|1110|30
+abril|808|LSC|La Serena, Chile|CO|101|SCL|Santiago, Chile|RM|1500|-15|1600|-25
+abril|505|ANF|Antofagasta, Chile|AN|606|CJC|Calama, Chile|AN|1800|10|1850|5
+mayo|101|SCL|Santiago, Chile|RM|202|PMC|Puerto Montt, Chile|LL|700|50|850|45
+mayo|101|SCL|Santiago, Chile|RM|202|PMC|Puerto Montt, Chile|LL|900|10|1050|5
+mayo|303|CCP|Concepcion, Chile|BI|101|SCL|Santiago, Chile|RM|1200|-20|1310|-30
+mayo|909|PUQ|Punta Arenas, Chile|MA|101|SCL|Santiago, Chile|RM|1600|25|1950|20
+junio|101|SCL|Santiago, Chile|RM|505|ANF|Antofagasta, Chile|AN|800|5|1000|-5
+junio|505|ANF|Antofagasta, Chile|AN|101|SCL|Santiago, Chile|RM|1100|45|1300|40
+junio|606|CJC|Calama, Chile|AN|202|PMC|Puerto Montt, Chile|LL|1400|0|1700|-10
+junio|808|LSC|La Serena, Chile|CO|303|CCP|Concepcion, Chile|BI|1700|15|1900|12
+julio|101|SCL|Santiago, Chile|RM|202|PMC|Puerto Montt, Chile|LL|700|20|850|15
+julio|101|SCL|Santiago, Chile|RM|202|PMC|Puerto Montt, Chile|LL|900|30|1050|25
+julio|101|SCL|Santiago, Chile|RM|202|PMC|Puerto Montt, Chile|LL|1100|10|1250|5
+julio|303|CCP|Concepcion, Chile|BI|101|SCL|Santiago, Chile|RM|1300|-12|1410|-20
+julio|909|PUQ|Punta Arenas, Chile|MA|101|SCL|Santiago, Chile|RM|1600|0|1950|-15
+agosto|101|SCL|Santiago, Chile|RM|505|ANF|Antofagasta, Chile|AN|800|60|1000|55
+agosto|101|SCL|Santiago, Chile|RM|505|ANF|Antofagasta, Chile|AN|1000|30|1200|25
+agosto|505|ANF|Antofagasta, Chile|AN|202|PMC|Puerto Montt, Chile|LL|1300|-5|1530|-15
+agosto|707|ZAL|Valdivia, Chile|LR|101|SCL|Santiago, Chile|RM|1700|18|1820|10
+septiembre|202|PMC|Puerto Montt, Chile|LL|303|CCP|Concepcion, Chile|BI|700|8|900|3
+septiembre|202|PMC|Puerto Montt, Chile|LL|303|CCP|Concepcion, Chile|BI|1000|22|1200|18
+septiembre|808|LSC|La Serena, Chile|CO|101|SCL|Santiago, Chile|RM|1400|-10|1500|-20
+octubre|101|SCL|Santiago, Chile|RM|303|CCP|Concepcion, Chile|BI|800|12|910|7
+octubre|303|CCP|Concepcion, Chile|BI|101|SCL|Santiago, Chile|RM|1100|28|1220|22
+octubre|606|CJC|Calama, Chile|AN|505|ANF|Antofagasta, Chile|AN|1500|0|1600|-8
+noviembre|101|SCL|Santiago, Chile|RM|909|PUQ|Punta Arenas, Chile|MA|700|35|1050|30
+noviembre|101|SCL|Santiago, Chile|RM|909|PUQ|Punta Arenas, Chile|MA|1000|15|1350|10
+noviembre|505|ANF|Antofagasta, Chile|AN|606|CJC|Calama, Chile|AN|1400|-18|1450|-25
+diciembre|909|PUQ|Punta Arenas, Chile|MA|101|SCL|Santiago, Chile|RM|800|25|1150|20
+diciembre|909|PUQ|Punta Arenas, Chile|MA|101|SCL|Santiago, Chile|RM|1100|40|1450|35
+diciembre|303|CCP|Concepcion, Chile|BI|202|PMC|Puerto Montt, Chile|LL|1500|-7|1640|-15
+diciembre|707|ZAL|Valdivia, Chile|LR|101|SCL|Santiago, Chile|RM|1800|5|1920|-2
